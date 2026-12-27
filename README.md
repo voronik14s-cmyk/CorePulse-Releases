@@ -13,11 +13,11 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Website</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong><a href="https://t.me/CorePulseApp">Telegram</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1">🛡 VirusTotal: 0 / 67</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases">Releases</a></strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/issues">Support</a></strong>
 </p>
 
 <p align="center">
@@ -106,9 +106,10 @@
 
 ---
 
-## Support & Feature Requests
+## Community, Support & Feature Requests
 
-Found a bug or want to suggest a new feature? Open a ticket in **[Issues](https://github.com/voronik14s-cmyk/CorePulse-Releases/issues)** with your CPU, GPU, motherboard model, and a screenshot.
+- **Official Telegram Channel (updates, polls & news):** **[@CorePulseApp](https://t.me/CorePulseApp)**
+- **Bug Reports & Feature Requests:** Open a ticket in **[GitHub Issues](https://github.com/voronik14s-cmyk/CorePulse-Releases/issues)** with your CPU, GPU, motherboard model, and a screenshot.
 
 ---
 
