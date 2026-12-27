@@ -21,8 +21,16 @@
 </p>
 
 <p align="center">
-  <img src="docs/preview.png" alt="CorePulse Interface Preview" width="880" />
+  <img src="docs/preview.png" alt="CorePulse Modern UI" width="900" />
 </p>
+
+### Скриншоты интерфейса
+
+| Стиль Retro (минимализм и живые графики) | Управление вентиляторами ПК и помпой СЖО |
+| :---: | :---: |
+| <img src="docs/preview_retro.png" alt="CorePulse Retro UI" width="440" /> | <img src="docs/preview_fans.png" alt="CorePulse Fan & AIO Pump Control" width="440" /> |
+| **Паспорт CPU / GPU / RAM (SPD) и здоровье SSD** | **Оптимизация Windows 10/11 (14 твиков + очистка)** |
+| <img src="docs/preview_specs.png" alt="CorePulse Hardware Passport" width="440" /> | <img src="docs/preview_optimizer.png" alt="CorePulse Windows Optimizer" width="440" /> |
 
 ---
 
