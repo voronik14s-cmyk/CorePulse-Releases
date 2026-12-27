@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">⬇ Download CorePulse.exe (v1.5.1)</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">⬇ Download CorePulse.exe (v1.5.2)</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Website</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -51,7 +51,7 @@
 
 ## Quick Start (No Installation Required)
 
-1. Download the standalone portable executable: **[CorePulse.exe (v1.5.1)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)** — single self-contained file, no `.NET` install required.
+1. Download the standalone portable executable: **[CorePulse.exe (v1.5.2)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)** — single self-contained file, no `.NET` install required.
 2. Run `CorePulse.exe` on any **Windows 10 / 11 (x64)** desktop PC or laptop.
 3. For full access to motherboard fan headers, AIO pumps, RAM SPD EEPROM chips, and kernel-level ETW FPS tracking, click **`[ RUN AS ADMIN ]`** in the top banner.
 
@@ -59,7 +59,7 @@
 > Zero detections across 67 security vendors — **[View Official VirusTotal Report](https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1)**.  
 > Because CorePulse is an independent freeware app without a commercial EV code-signing certificate yet, Windows SmartScreen may show an unknown publisher prompt on first launch — click **More info → Run anyway**.
 > ```text
-> SHA-256 (v1.5.1): 33afac435fd691b16969f8cdcc355b197f84b1a321d80e4b0be882a6e8b8d2e4
+> SHA-256 (v1.5.2): 49e867d894f5588b23d702978773e5542192226ec0563865ebe03fef78c4df8e
 > ```
 >
 > <details>
