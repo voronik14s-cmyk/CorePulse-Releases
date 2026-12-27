@@ -13,6 +13,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Сайт проекта</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong><a href="https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1">🛡 VirusTotal: 0 / 67</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases">Все релизы</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/issues">Поддержка и идеи</a></strong>
@@ -46,12 +48,18 @@
 2. Запустите `CorePulse.exe` на любом ПК или ноутбуке с **Windows 10 / 11 (x64)**.
 3. Для полного доступа к вентиляторам материнской платы, помпе СЖО, чипам ОЗУ (SPD) и реальному ETW FPS нажмите в приложении **`[ ЗАПУСТИТЬ ОТ АДМИНА ]`**.
 
-> **Почему Windows SmartScreen может показать предупреждение?**  
-> Это независимое бесплатное приложение без платной корпоративной подписи EV. Нажмите **«Подробнее» → «Выполнить в любом случае»**.  
-> Контрольная сумма текущей сборки `v1.5.0`:
+> **Проверка безопасности (VirusTotal — `0 / 67` чисто):**  
+> Ни один из 67 антивирусов не обнаружил угроз — **[открыть официальный отчёт VirusTotal](https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1)**.  
+> Если Windows SmartScreen покажет предупреждение для нового независимого приложения без платной EV-подписи, нажмите **«Подробнее» → «Выполнить в любом случае»**.
 > ```text
-> SHA-256: 28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1
+> SHA-256 (v1.5.0): 28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1
 > ```
+>
+> <details>
+> <summary>Показать скриншот проверки VirusTotal (0 / 67)</summary>
+> <br/>
+> <img src="docs/virustotal.png" alt="CorePulse VirusTotal 0/67 Clean" width="840" />
+> </details>
 
 ---
 
