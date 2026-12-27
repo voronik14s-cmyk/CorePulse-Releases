@@ -5,19 +5,25 @@
 <h1 align="center">CorePulse</h1>
 
 <p align="center">
-  <strong>Универсальный центр мониторинга, охлаждения, FPS-оверлея и оптимизации ПК для Windows 10/11 (x64)</strong><br/>
-  <sub>All-in-one PC Hardware Monitor, Per-Fan &amp; AIO Pump Controller, Anti-Cheat-Safe ETW FPS HUD, GPU Tuner, RGB &amp; Windows Optimizer</sub>
+  <strong>Универсальный центр мониторинга, управления вентиляторами и помпой СЖО, реального FPS и оптимизации ПК</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">
-    <img src="https://img.shields.io/badge/Скачать_бесплатно-CorePulse.exe_(v1.5.0)-E81542?style=for-the-badge&logo=windows" alt="Download CorePulse.exe"/>
-  </a>
-  <a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">
-    <img src="https://img.shields.io/badge/Сайт_проекта-Открыть-1F222C?style=for-the-badge" alt="Website"/>
-  </a>
-  <img src="https://img.shields.io/badge/Windows-10_%2F_11_x64-00D4FF?style=for-the-badge" alt="Windows 10/11 x64"/>
-  <img src="https://img.shields.io/badge/Языки-RU_%7C_EN_%7C_DE_%7C_ES_%7C_FR_%7C_ZH-A855F7?style=for-the-badge" alt="6 Languages"/>
+  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">⬇ Скачать CorePulse.exe (v1.5.0)</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Сайт проекта</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases">Все релизы</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/issues">Поддержка и идеи</a></strong>
+</p>
+
+<p align="center">
+  <code>Windows 10 / 11 (x64)</code> &nbsp;·&nbsp;
+  <code>1 портативный файл (без .NET)</code> &nbsp;·&nbsp;
+  <code>RU · EN · DE · ES · FR · ZH</code> &nbsp;·&nbsp;
+  <code>Modern &amp; Retro</code> &nbsp;·&nbsp;
+  <code>Бесплатно</code>
 </p>
 
 <p align="center">
