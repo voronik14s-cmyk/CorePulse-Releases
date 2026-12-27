@@ -144,13 +144,15 @@
 
     <div class="preview-box">
       <div class="preview-tabs">
-        <button class="preview-tab active" onclick="selectShot('preview.png', this)" data-i18n="tab_modern">Главная (Modern)</button>
-        <button class="preview-tab" onclick="selectShot('preview_retro.png', this)" data-i18n="tab_retro">Стиль Retro</button>
-        <button class="preview-tab" onclick="selectShot('preview_fans.png', this)" data-i18n="tab_fans">Кулеры и Помпа СЖО</button>
-        <button class="preview-tab" onclick="selectShot('preview_specs.png', this)" data-i18n="tab_specs">Паспорт CPU / GPU / RAM</button>
-        <button class="preview-tab" onclick="selectShot('preview_optimizer.png', this)" data-i18n="tab_opt">Оптимизация Windows</button>
+        <button class="preview-tab active" onclick="selectShot('preview.png', this, '')" data-i18n="tab_modern">Главная (Modern)</button>
+        <button class="preview-tab" onclick="selectShot('preview_retro.png', this, '')" data-i18n="tab_retro">Стиль Retro</button>
+        <button class="preview-tab" onclick="selectShot('preview_fans.png', this, '')" data-i18n="tab_fans">Кулеры и Помпа СЖО</button>
+        <button class="preview-tab" onclick="selectShot('preview_specs.png', this, '')" data-i18n="tab_specs">Паспорт CPU / GPU / RAM</button>
+        <button class="preview-tab" onclick="selectShot('preview_card.png', this, 'card_caption')" data-i18n="tab_card">Карточка сборки (📷)</button>
+        <button class="preview-tab" onclick="selectShot('preview_optimizer.png', this, '')" data-i18n="tab_opt">Оптимизация Windows</button>
       </div>
       <img id="previewImg" src="preview.png" alt="CorePulse Preview" />
+      <div id="previewCaption" style="display:none;text-align:center;color:var(--muted);font-size:13px;padding:10px 8px 2px;"></div>
     </div>
 
     <section class="grid">
@@ -226,7 +228,8 @@
         f6_d: "Мгновенное переключение между Modern Crimson Pro и Retro CRT (7 палитр), адаптивная 3D-модель вашего ПК/ноутбука и RGB с привязкой к температуре.",
         sha_label: "Проверка целостности (CorePulse.exe v1.5.0 SHA-256):",
         vt_btn: "✓ VirusTotal: 0 / 67 (Чисто)",
-        tab_modern: "Главная (Modern)", tab_retro: "Стиль Retro", tab_fans: "Кулеры и Помпа СЖО", tab_specs: "Паспорт CPU / GPU / RAM", tab_opt: "Оптимизация Windows"
+        tab_modern: "Главная (Modern)", tab_retro: "Стиль Retro", tab_fans: "Кулеры и Помпа СЖО", tab_specs: "Паспорт CPU / GPU / RAM", tab_card: "Карточка сборки (📷)", tab_opt: "Оптимизация Windows",
+        card_caption: "За создание карточки сборки (1600×900 PNG, без серийников) отвечает кнопка камеры (📷) в правом верхнем углу Главного экрана или кнопки «Копировать карточку» / «Сохранить PNG» в Паспорте железа."
       },
       en: {
         nav_releases: "Releases", nav_issues: "Issues",
@@ -250,13 +253,26 @@
         f6_d: "Switch live between Modern Crimson Pro and Retro CRT (7 palettes), adaptive 3D PC/laptop rig render and temperature-synced RGB lighting.",
         sha_label: "File Integrity (CorePulse.exe v1.5.0 SHA-256):",
         vt_btn: "✓ VirusTotal: 0 / 67 (Clean)",
-        tab_modern: "Dashboard (Modern)", tab_retro: "Retro Style", tab_fans: "Fans & AIO Pump", tab_specs: "CPU / GPU / RAM Specs", tab_opt: "Windows Optimizer"
+        tab_modern: "Dashboard (Modern)", tab_retro: "Retro Style", tab_fans: "Fans & AIO Pump", tab_specs: "CPU / GPU / RAM Specs", tab_card: "Build Card (📷)", tab_opt: "Windows Optimizer",
+        card_caption: "Generated in 1 click via the Camera button (📷) in the top-right corner of the Dashboard, or via Copy / Save PNG in the Hardware Passport tab (privacy-safe, zero serial numbers)."
       }
     };
-    function selectShot(src, btn) {
+    let currentCaptionKey = "";
+    function selectShot(src, btn, captionKey) {
       document.getElementById("previewImg").src = src;
       document.querySelectorAll(".preview-tab").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
+      currentCaptionKey = captionKey || "";
+      updateCaption();
+    }
+    function updateCaption() {
+      const cap = document.getElementById("previewCaption");
+      if (currentCaptionKey && dict[lang][currentCaptionKey]) {
+        cap.textContent = dict[lang][currentCaptionKey];
+        cap.style.display = "block";
+      } else {
+        cap.style.display = "none";
+      }
     }
     let lang = (navigator.language || "ru").toLowerCase().startsWith("ru") ? "ru" : "en";
     function applyLang() {
@@ -266,6 +282,7 @@
         const k = el.getAttribute("data-i18n");
         if (dict[lang][k]) el.textContent = dict[lang][k];
       });
+      updateCaption();
     }
     function toggleLang() { lang = lang === "ru" ? "en" : "ru"; applyLang(); }
     applyLang();
