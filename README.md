@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">⬇ Скачать CorePulse.exe (v1.5.0)</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">⬇ Скачать CorePulse.exe (v1.5.1)</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Сайт проекта</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -51,7 +51,7 @@
 
 ## Быстрый старт (без установки .NET)
 
-1. Скачайте автономный файл **[CorePulse.exe (v1.5.0)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)** — установка не требуется, всё в одном `.exe`.
+1. Скачайте автономный файл **[CorePulse.exe (v1.5.1)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)** — установка не требуется, всё в одном `.exe`.
 2. Запустите `CorePulse.exe` на любом ПК или ноутбуке с **Windows 10 / 11 (x64)**.
 3. Для полного доступа к вентиляторам материнской платы, помпе СЖО, чипам ОЗУ (SPD) и реальному ETW FPS нажмите в приложении **`[ ЗАПУСТИТЬ ОТ АДМИНА ]`**.
 
@@ -59,7 +59,7 @@
 > Ни один из 67 антивирусов не обнаружил угроз — **[открыть официальный отчёт VirusTotal](https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1)**.  
 > Если Windows SmartScreen покажет предупреждение для нового независимого приложения без платной EV-подписи, нажмите **«Подробнее» → «Выполнить в любом случае»**.
 > ```text
-> SHA-256 (v1.5.0): 28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1
+> SHA-256 (v1.5.1): 33afac435fd691b16969f8cdcc355b197f84b1a321d80e4b0be882a6e8b8d2e4
 > ```
 >
 > <details>
