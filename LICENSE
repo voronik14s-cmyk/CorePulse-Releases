@@ -1,0 +1,18 @@
+CorePulse Freeware License
+Copyright (c) 2026 CorePulse
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the CorePulse executable ("Software") from the official CorePulse Releases
+repository, to download, install, and use the Software for personal or
+non-commercial purposes, subject to the following conditions:
+
+1. No Source Code Rights: This license grants rights only to the distributed
+   binary executable. You may not reverse engineer, decompile, disassemble, or
+   redistribute modified versions of the Software without prior written
+   permission from the author.
+2. Redistribution: Sharing direct links to the official GitHub Releases page is
+   encouraged. Re-hosting or bundling the executable in third-party installers
+   or commercial packages without permission is prohibited.
+3. Disclaimer: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. Hardware tuning, overclocking, and manual fan/pump speed
+   adjustments are performed at the user's own discretion and risk.

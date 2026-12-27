@@ -1,0 +1,100 @@
+<p align="center">
+  <img src="docs/logo.png" alt="CorePulse Logo" width="104" height="104" />
+</p>
+
+<h1 align="center">CorePulse</h1>
+
+<p align="center">
+  <strong>Универсальный центр мониторинга, охлаждения, FPS-оверлея и оптимизации ПК для Windows 10/11 (x64)</strong><br/>
+  <sub>All-in-one PC Hardware Monitor, Per-Fan &amp; AIO Pump Controller, Anti-Cheat-Safe ETW FPS HUD, GPU Tuner, RGB &amp; Windows Optimizer</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe">
+    <img src="https://img.shields.io/badge/Скачать_бесплатно-CorePulse.exe_(v1.5.0)-E81542?style=for-the-badge&logo=windows" alt="Download CorePulse.exe"/>
+  </a>
+  <a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">
+    <img src="https://img.shields.io/badge/Сайт_проекта-Открыть-1F222C?style=for-the-badge" alt="Website"/>
+  </a>
+  <img src="https://img.shields.io/badge/Windows-10_%2F_11_x64-00D4FF?style=for-the-badge" alt="Windows 10/11 x64"/>
+  <img src="https://img.shields.io/badge/Языки-RU_%7C_EN_%7C_DE_%7C_ES_%7C_FR_%7C_ZH-A855F7?style=for-the-badge" alt="6 Languages"/>
+</p>
+
+<p align="center">
+  <img src="docs/preview.png" alt="CorePulse Interface Preview" width="880" />
+</p>
+
+---
+
+## Быстрый старт (без установки .NET)
+
+1. Скачайте автономный файл **[CorePulse.exe (v1.5.0)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)** — установка не требуется, всё в одном `.exe`.
+2. Запустите `CorePulse.exe` на любом ПК или ноутбуке с **Windows 10 / 11 (x64)**.
+3. Для полного доступа к вентиляторам материнской платы, помпе СЖО, чипам ОЗУ (SPD) и реальному ETW FPS нажмите в приложении **`[ ЗАПУСТИТЬ ОТ АДМИНА ]`**.
+
+> **Почему Windows SmartScreen может показать предупреждение?**  
+> Это независимое бесплатное приложение без платной корпоративной подписи EV. Нажмите **«Подробнее» → «Выполнить в любом случае»**.  
+> Контрольная сумма текущей сборки `v1.5.0`:
+> ```text
+> SHA-256: 28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1
+> ```
+
+---
+
+## Заменяет 5 программ одним лёгким файлом
+
+### 1. Мониторинг ПК, адаптивная 3D-модель и паспорт CPU / GPU / RAM / SSD
+- Полная телеметрия **AMD / Intel / NVIDIA**, материнской платы, кулеров, уровня шума (`~дБА`) и системных режимов питания Windows.
+- **Паспорт железа уровня CPU-Z / GPU-Z:** архитектура, кэши L1/L2/L3 (`3D V-Cache`), инструкции CPUID (`AVX-512`, `AVX2`), вендор видеокарты, CUDA-ядра, VBIOS, шина PCIe, подробности каждого слота ОЗУ + **определение чипов памяти (Hynix / Samsung / Micron) из SPD EEPROM** через WHQL-драйвер `PawnIO`.
+- **Здоровье SSD (S.M.A.R.T.):** остаточный ресурс `%`, температура, записанные `TBW`, часы наработки + **защита от перегрева CPU/GPU** с уведомлениями.
+- **9 адаптивных 3D-моделей ПК и ноутбуков** под реальные комплектующие + загрузка своего фото.
+
+### 2. Индивидуальное управление каждым вентилятором ПК и помпой СЖО
+- Управление всеми PWM-разъёмами материнской платы (**Nuvoton / ITE / Fintek / ASUS EC / Gigabyte EC**), USB-контроллерами СЖО (**Corsair / NZXT Kraken / Aquacomputer / Razer**) и отдельными вентиляторами GPU.
+- **3 режима для каждого канала:** `BIOS / Авто`, `Вручную %` и `Кривая °C` по датчику **CPU**, **GPU** или **MAX (CPU/GPU)**.
+- **Защита помпы СЖО (минимум 35%)**, кнопка **`Тест 3с`** для мгновенного поиска нужного разъёма, переименование каналов, глобальные пресеты (*Тихий / Баланс / Максимум / Сброс в BIOS*) и безопасный возврат в BIOS при закрытии.
+
+### 3. Реальный FPS (ETW) и конструктор игрового HUD (`Ctrl+Shift+O`)
+- Считает кадры напрямую из ядра Windows (ETW: DXGI / D3D9 / DxgKrnl) — **без инжекта DLL и безопасно для античитов**.
+- Показывает **FPS, AVG, 1% Low, 0.1% Low, Frametime** и график стабильности кадра.
+- Полный конструктор оверлея: вертикальный/горизонтальный вид, масштаб 65%–180%, прозрачность фона до 0%, выбор каждого датчика.
+
+### 4. Безопасный разгон GPU + 5-точечная кривая вентиляторов (Fan Curve)
+- Power Limit (Вт), Core / Memory Clock Offset, сохранение профилей, мгновенный сброс в сток и интерактивный график кривой вентиляторов GPU.
+
+### 5. Подсветка комплектующих (OpenRGB SDK)
+- Управление RGB/ARGB всех комплектующих через OpenRGB SDK с режимом **синхронизации цвета с температурой CPU или GPU**.
+
+### 6. Оптимизация Windows, автозагрузка, очистка ОЗУ и драйверы
+- **14 безопасных обратимых твиков Windows 10/11** (Игры и FPS, Система, Приватность, Сеть), Игровой пресет и откат к стандарту Windows.
+- Менеджер автозагрузки Windows, освобождение ОЗУ (`RAM Trim`), очистка Temp, сброс DNS и категоризированный менеджер драйверов.
+
+### 7. Два стиля интерфейса (`Modern` и `Retro`), 6 языков и автообновление
+- Мгновенное переключение между **Modern (Crimson Pro)** и **Retro CRT** + 7 цветовых палитр.
+- **6 языков на лету:** Русский, English, Deutsch, Español, Français, 简体中文.
+- **Системный трей**, автозапуск с Windows и **автообновление в 1 клик** прямо из этого репозитория.
+
+---
+
+## English Summary
+
+**CorePulse** is a free, portable, all-in-one Windows 10/11 (x64) desktop utility replacing multiple heavy vendor suites:
+- Real-time hardware telemetry + **CPU / GPU / RAM (SPD IC/Die) / SSD S.M.A.R.T.** inspector
+- **Per-channel PC Fan & AIO Pump speed control** (Manual %, BIOS Auto, CPU/GPU curves, 35% pump safety floor, 3s fan identify test)
+- **Anti-cheat-safe ETW FPS monitor** (`FPS`, `AVG`, `1% / 0.1% Low`, `Frametime`) & customizable in-game HUD (`Ctrl+Shift+O`)
+- **GPU Overclocking & 5-point Fan Curve**, **OpenRGB** temperature-synced lighting, **14 reversible Windows optimizations**, driver manager & 1-click auto-updater
+- Live **Modern & Retro** UI styles + **6 languages** (`EN`, `RU`, `DE`, `ES`, `FR`, `ZH`)
+
+**Download:** [CorePulse.exe (Latest Release)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe)
+
+---
+
+## Обратная связь / Issues
+
+Нашли ошибку или есть идея для новой функции? Создайте обращение во вкладке **[Issues](https://github.com/voronik14s-cmyk/CorePulse-Releases/issues)** — укажите модель процессора, видеокарты, материнской платы и приложите скриншот.
+
+---
+
+## Лицензия
+
+CorePulse распространяется как бесплатное программное обеспечение (**Freeware**, см. [LICENSE](LICENSE)). Исходный код является закрытым; данный репозиторий предназначен исключительно для публичных релизов, документации и обратной связи.
