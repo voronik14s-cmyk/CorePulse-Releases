@@ -3,27 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CorePulse — PC Hardware Monitor, Fan &amp; AIO Pump Control, Real ETW FPS HUD</title>
+  <title>Pin4 — PC Hardware Monitor, Fan &amp; AIO Pump Control, Real ETW FPS HUD</title>
   <meta name="description" content="Free portable all-in-one Windows 10/11 utility: hardware telemetry, per-fan &amp; AIO pump speed control, anti-cheat-safe ETW FPS HUD, CPU/GPU/RAM (SPD) inspector, GPU tuning, OpenRGB &amp; Windows optimizer." />
   <link rel="icon" type="image/png" href="logo.png" />
   <style>
     :root {
-      --bg: #0a0b10;
-      --card: #12141d;
+      --bg: #0a0b0d;
+      --card: #12141a;
       --card-border: rgba(255, 255, 255, 0.08);
-      --text: #f3f5fa;
-      --muted: #9aa3b8;
-      --accent: #e81542;
-      --accent-glow: rgba(232, 21, 66, 0.35);
-      --cyan: #22d3ee;
+      --text: #f4f4f5;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-glow: rgba(59, 130, 246, 0.28);
+      --cyan: #60a5fa;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background:
-        radial-gradient(900px 500px at 50% -10%, rgba(232, 21, 66, 0.16), transparent 65%),
-        radial-gradient(700px 420px at 85% 20%, rgba(34, 211, 238, 0.08), transparent 60%),
-        var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
@@ -45,22 +42,21 @@
     .hero { text-align: center; max-width: 820px; margin: 0 auto 56px; }
     .hero-logo { width: 92px; height: 92px; margin-bottom: 20px; filter: drop-shadow(0 12px 28px rgba(0,0,0,0.65)); }
     .pill {
-      display: inline-block; padding: 5px 14px; border-radius: 999px;
-      background: rgba(232, 21, 66, 0.12); border: 1px solid rgba(232, 21, 66, 0.35);
-      color: #ff6b8a; font-size: 12.5px; font-weight: 600; margin-bottom: 18px;
+      display: inline-block; padding: 5px 14px; border-radius: 6px;
+      background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #93c5fd; font-size: 12.5px; font-weight: 600; margin-bottom: 18px;
     }
     h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 18px; }
     .hero p { color: var(--muted); font-size: 17px; margin-bottom: 30px; }
     .cta-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 16px; }
     .btn-primary {
       display: inline-flex; align-items: center; gap: 10px;
-      background: linear-gradient(135deg, #ff2e58, #d4103e);
+      background: #2563eb;
       color: #fff; text-decoration: none; font-weight: 700; font-size: 16px;
-      padding: 14px 28px; border-radius: 12px;
-      box-shadow: 0 10px 28px var(--accent-glow);
-      transition: transform 0.15s, box-shadow 0.15s;
+      padding: 14px 28px; border-radius: 10px;
+      transition: background 0.15s, transform 0.15s;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(232, 21, 66, 0.5); }
+    .btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); }
     .btn-secondary {
       display: inline-flex; align-items: center; gap: 8px;
       background: var(--card); border: 1px solid var(--card-border);
@@ -85,7 +81,7 @@
     }
     .preview-tab:hover { color: var(--text); border-color: rgba(255,255,255,0.2); }
     .preview-tab.active {
-      background: rgba(232, 21, 66, 0.18); border-color: rgba(232, 21, 66, 0.55);
+      background: rgba(59, 130, 246, 0.18); border-color: rgba(59, 130, 246, 0.55);
       color: #fff;
     }
     .preview-box img { width: 100%; border-radius: 12px; display: block; }
@@ -120,11 +116,11 @@
   <div class="wrap">
     <nav>
       <div class="brand">
-        <img src="logo.png" alt="CorePulse" />
-        <span>CorePulse</span>
+        <img src="logo.png" alt="Pin4" />
+        <span>Pin4</span>
       </div>
       <div class="nav-links">
-        <a href="https://t.me/CorePulseApp" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://t.me/Pin4App" target="_blank" rel="noopener">Telegram</a>
         <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases" target="_blank" rel="noopener" data-i18n="nav_releases">Releases</a>
         <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/issues" target="_blank" rel="noopener" data-i18n="nav_issues">Support</a>
         <button class="lang-btn" id="langBtn" onclick="toggleLang()">RU</button>
@@ -132,12 +128,12 @@
     </nav>
 
     <section class="hero">
-      <img class="hero-logo" src="logo.png" alt="CorePulse Logo" />
-      <div><span class="pill" data-i18n="badge">v1.5.2 · Windows 10 / 11 (x64) · Single Portable EXE</span></div>
+      <img class="hero-logo" src="logo.png" alt="Pin4 Logo" />
+      <div><span class="pill" data-i18n="badge">v1.6.0 · Windows 10 / 11 (x64) · Single Portable EXE</span></div>
       <h1 data-i18n="title">Complete PC Control in One Clean App</h1>
       <p data-i18n="subtitle">Full hardware monitoring, per-channel PC fan &amp; AIO pump control, anti-cheat-safe ETW FPS HUD, CPU/GPU/RAM (SPD) passport, 1-click PC Build Card, GPU overclocking, OpenRGB and Windows optimization.</p>
       <div class="cta-row">
-        <a class="btn-primary" href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/CorePulse.exe" data-i18n="btn_download">Download CorePulse.exe (Free)</a>
+        <a class="btn-primary" href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/Pin4.exe" data-i18n="btn_download">Download Pin4.exe (Free)</a>
         <a class="btn-secondary" href="https://github.com/voronik14s-cmyk/CorePulse-Releases" target="_blank" rel="noopener" data-i18n="btn_github">View on GitHub</a>
       </div>
       <div class="meta" data-i18n="meta">No .NET install required · 6 languages · Modern &amp; Retro UI · 1-click Auto-Updater</div>
@@ -145,14 +141,16 @@
 
     <div class="preview-box">
       <div class="preview-tabs">
-        <button class="preview-tab active" onclick="selectShot('preview.png', this, '')" data-i18n="tab_modern">Dashboard (Modern)</button>
-        <button class="preview-tab" onclick="selectShot('preview_retro.png', this, '')" data-i18n="tab_retro">Retro Style</button>
-        <button class="preview-tab" onclick="selectShot('preview_fans.png', this, '')" data-i18n="tab_fans">Fans &amp; AIO Pump</button>
+        <button class="preview-tab active" onclick="selectShot('preview.png', this, '')" data-i18n="tab_modern">Dashboard</button>
         <button class="preview-tab" onclick="selectShot('preview_specs.png', this, '')" data-i18n="tab_specs">CPU / GPU / RAM Specs</button>
-        <button class="preview-tab" onclick="selectShot('preview_card.png', this, 'card_caption')" data-i18n="tab_card">Build Card (📷)</button>
+        <button class="preview-tab" onclick="selectShot('preview_fans.png', this, '')" data-i18n="tab_fans">Fans &amp; AIO Pump</button>
+        <button class="preview-tab" onclick="selectShot('preview_fps.png', this, '')" data-i18n="tab_fps">FPS &amp; HUD</button>
+        <button class="preview-tab" onclick="selectShot('preview_rgb.png', this, '')" data-i18n="tab_rgb">RGB Lighting</button>
+        <button class="preview-tab" onclick="selectShot('preview_drivers.png', this, '')" data-i18n="tab_drivers">Drivers</button>
         <button class="preview-tab" onclick="selectShot('preview_optimizer.png', this, '')" data-i18n="tab_opt">Windows Optimizer</button>
+        <button class="preview-tab" onclick="selectShot('preview_themes.png', this, '')" data-i18n="tab_themes">Themes &amp; Languages</button>
       </div>
-      <img id="previewImg" src="preview.png" alt="CorePulse Preview" />
+      <img id="previewImg" src="preview.png" alt="Pin4 Preview" />
       <div id="previewCaption" style="display:none;text-align:center;color:var(--muted);font-size:13px;padding:10px 8px 2px;"></div>
     </div>
 
@@ -191,17 +189,17 @@
 
     <div class="checksum">
       <div>
-        <strong data-i18n="sha_label">File Integrity (CorePulse.exe v1.5.2 SHA-256):</strong><br/>
-        <code>49e867d894f5588b23d702978773e5542192226ec0563865ebe03fef78c4df8e</code>
+        <strong data-i18n="sha_label">File Integrity (Pin4.exe v1.6.0 SHA-256):</strong><br/>
+        <code>8d1b7fd34f08ae5860e716baa6d9e75fdc597e3240354fbce22c989132474898</code>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
         <a class="btn-secondary" style="padding:10px 16px;font-size:13px;border-color:rgba(16,185,129,0.55);color:#34d399;" href="https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1" target="_blank" rel="noopener" data-i18n="vt_btn">✓ VirusTotal: 0 / 67 (Clean)</a>
-        <a class="btn-secondary" style="padding:10px 16px;font-size:13px;" href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/tag/v1.5.2" target="_blank" rel="noopener">v1.5.2 Release</a>
+        <a class="btn-secondary" style="padding:10px 16px;font-size:13px;" href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/tag/v1.6.0" target="_blank" rel="noopener">v1.6.0 Release</a>
       </div>
     </div>
 
     <footer>
-      CorePulse © 2026 · <a href="https://t.me/CorePulseApp" target="_blank" rel="noopener">Telegram (@CorePulseApp)</a> · <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases" target="_blank" rel="noopener">GitHub Releases</a>
+      Pin4 © 2026 · <a href="https://t.me/Pin4App" target="_blank" rel="noopener">Telegram (@Pin4App)</a> · <a href="https://github.com/voronik14s-cmyk/CorePulse-Releases" target="_blank" rel="noopener">GitHub Releases</a>
     </footer>
   </div>
 
@@ -209,10 +207,10 @@
     const dict = {
       en: {
         nav_releases: "Releases", nav_issues: "Support",
-        badge: "v1.5.2 · Windows 10 / 11 (x64) · Single Portable EXE",
+        badge: "v1.6.0 · Windows 10 / 11 (x64) · Single Portable EXE",
         title: "Complete PC Control in One Clean App",
         subtitle: "Full hardware monitoring, per-channel PC fan & AIO pump control, anti-cheat-safe ETW FPS HUD, CPU/GPU/RAM (SPD) passport, 1-click PC Build Card, GPU overclocking, OpenRGB and Windows optimization.",
-        btn_download: "Download CorePulse.exe (Free)",
+        btn_download: "Download Pin4.exe (Free)",
         btn_github: "View on GitHub",
         meta: "No .NET install required · 6 languages · Modern & Retro UI · 1-click Auto-Updater",
         f1_t: "Per-Fan & AIO Pump Control",
@@ -227,17 +225,16 @@
         f5_d: "14 reversible gaming & latency tweaks, Windows startup manager, RAM Trim, Temp cleanup, plus categorized drivers and backups.",
         f6_t: "Modern + Retro UI & OpenRGB",
         f6_d: "Switch live between Modern Crimson Pro and Retro CRT (7 palettes), adaptive 3D PC/laptop rig render and temperature-synced RGB lighting.",
-        sha_label: "File Integrity (CorePulse.exe v1.5.2 SHA-256):",
+        sha_label: "File Integrity (Pin4.exe v1.6.0 SHA-256):",
         vt_btn: "✓ VirusTotal: 0 / 67 (Clean)",
-        tab_modern: "Dashboard (Modern)", tab_retro: "Retro Style", tab_fans: "Fans & AIO Pump", tab_specs: "CPU / GPU / RAM Specs", tab_card: "Build Card (📷)", tab_opt: "Windows Optimizer",
-        card_caption: "Generated in 1 click via the Camera button (📷) in the top-right corner of the Dashboard, or via Copy / Save PNG in the Hardware Passport tab (privacy-safe, zero serial numbers)."
+        tab_modern: "Dashboard", tab_specs: "CPU / GPU / RAM Specs", tab_fans: "Fans & AIO Pump", tab_fps: "FPS & HUD", tab_rgb: "RGB Lighting", tab_drivers: "Drivers", tab_opt: "Windows Optimizer", tab_themes: "Themes & Languages"
       },
       ru: {
         nav_releases: "Релизы", nav_issues: "Поддержка",
-        badge: "v1.5.2 · Windows 10 / 11 (x64) · 1 портативный файл",
+        badge: "v1.6.0 · Windows 10 / 11 (x64) · 1 портативный файл",
         title: "Весь контроль над ПК в одном приложении",
         subtitle: "Мониторинг всех датчиков, индивидуальное управление каждым вентилятором и помпой СЖО, реальный ETW FPS HUD без банов античитов, паспорт CPU/GPU/RAM (SPD), карточка сборки в 1 клик, разгон GPU, RGB и оптимизация Windows.",
-        btn_download: "Скачать CorePulse.exe (Бесплатно)",
+        btn_download: "Скачать Pin4.exe (Бесплатно)",
         btn_github: "Страница на GitHub",
         meta: "Без установки .NET · 6 языков · Стили Modern и Retro · Автообновление в 1 клик",
         f1_t: "Вентиляторы ПК и помпа СЖО",
@@ -252,10 +249,9 @@
         f5_d: "14 обратимых твиков для игр и отклика, менеджер автозагрузки, очистка ОЗУ и Temp, плюс драйверы по категориям и резервное копирование.",
         f6_t: "Два стиля интерфейса и OpenRGB",
         f6_d: "Мгновенное переключение между Modern Crimson Pro и Retro CRT (7 палитр), адаптивная 3D-модель вашего ПК/ноутбука и RGB с привязкой к температуре.",
-        sha_label: "Проверка целостности (CorePulse.exe v1.5.2 SHA-256):",
+        sha_label: "Проверка целостности (Pin4.exe v1.6.0 SHA-256):",
         vt_btn: "✓ VirusTotal: 0 / 67 (Чисто)",
-        tab_modern: "Главная (Modern)", tab_retro: "Стиль Retro", tab_fans: "Кулеры и Помпа СЖО", tab_specs: "Паспорт CPU / GPU / RAM", tab_card: "Карточка сборки (📷)", tab_opt: "Оптимизация Windows",
-        card_caption: "За создание карточки сборки (1600×900 PNG, без серийников) отвечает кнопка камеры (📷) в правом верхнем углу Главного экрана или кнопки «Копировать карточку» / «Сохранить PNG» в Паспорте железа."
+        tab_modern: "Главная", tab_specs: "Паспорт CPU / GPU / RAM", tab_fans: "Кулеры и Помпа СЖО", tab_fps: "FPS и HUD", tab_rgb: "Подсветка RGB", tab_drivers: "Драйверы", tab_opt: "Оптимизация Windows", tab_themes: "Темы и Языки"
       }
     };
     let lang = "en";
