@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.0)</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.0)</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://voronik14s-cmyk.github.io/CorePulse-Releases/">Website</a></strong>
+  <strong><a href="https://voronik14s-cmyk.github.io/Pin4/">Website</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://t.me/Pin4App">Telegram</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1">🛡 VirusTotal: 0 / 67</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://github.com/voronik14s-cmyk/CorePulse-Releases/releases">Releases</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases">Releases</a></strong>
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@
 
 ## Quick Start (No Installation Required)
 
-1. Download the standalone portable executable: **[Pin4.exe (v1.6.0)](https://github.com/voronik14s-cmyk/CorePulse-Releases/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
+1. Download the standalone portable executable: **[Pin4.exe (v1.6.0)](https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
 2. Run `Pin4.exe` on any **Windows 10 / 11 (x64)** desktop PC or laptop.
 3. For full access to motherboard fan headers, AIO pumps, RAM SPD EEPROM chips, and kernel-level ETW FPS tracking, click **`[ RUN AS ADMIN ]`** in the top banner.
 
@@ -109,7 +109,7 @@
 ## Community, Support & Feature Requests
 
 - **Official Telegram Channel (updates, polls & news):** **[@Pin4App](https://t.me/Pin4App)**
-- **Bug Reports & Feature Requests:** Open a ticket in **[GitHub Issues](https://github.com/voronik14s-cmyk/CorePulse-Releases/issues)** with your CPU, GPU, motherboard model, and a screenshot.
+- **Bug Reports & Feature Requests:** Open a ticket in **[GitHub Issues](https://github.com/voronik14s-cmyk/Pin4/issues)** with your CPU, GPU, motherboard model, and a screenshot.
 
 ---
 
