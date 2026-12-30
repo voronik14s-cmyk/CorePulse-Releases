@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.0)</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.1)</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/Pin4/">Website</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -51,7 +51,7 @@
 
 ## Quick Start (No Installation Required)
 
-1. Download the standalone portable executable: **[Pin4.exe (v1.6.0)](https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
+1. Download the standalone portable executable: **[Pin4.exe (v1.6.1)](https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
 2. Run `Pin4.exe` on any **Windows 10 / 11 (x64)** desktop PC or laptop.
 3. For full access to motherboard fan headers, AIO pumps, RAM SPD EEPROM chips, and kernel-level ETW FPS tracking, click **`[ RUN AS ADMIN ]`** in the top banner.
 
@@ -59,7 +59,7 @@
 > Zero detections across 67 security vendors — **[View Official VirusTotal Report](https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1)**.  
 > Because Pin4 is an independent freeware app without a commercial EV code-signing certificate yet, Windows SmartScreen may show an unknown publisher prompt on first launch — click **More info → Run anyway**.
 > ```text
-> SHA-256 (v1.6.0): 8d1b7fd34f08ae5860e716baa6d9e75fdc597e3240354fbce22c989132474898
+> SHA-256 (v1.6.1): 314eebb17b6a3553afbd033c213e5245449c6ccf3e212d400a23cd45aa84d5b4
 > ```
 >
 > <details>
@@ -77,7 +77,7 @@
 - **CPU-Z / GPU-Z / RAM-Z Grade Inspector:** CPU architecture, process node, L1/L2/L3 caches (`3D V-Cache`), live CPUID instruction sets (`AVX-512`, `AVX2`, `FMA3`, `AES-NI`), GPU board partner (`ASUS`, `MSI`, `Gigabyte`, `Sapphire`, etc.), CUDA cores, VBIOS, real PCIe link state, per-slot RAM specs + **direct DRAM IC/Die chip detection (SK Hynix / Samsung / Micron) from SPD EEPROM** via WHQL-signed `PawnIO`.
 - **SSD S.M.A.R.T. Health & Thermal Protection:** remaining drive life (`%`), temperature, total bytes written (`TBW`), power-on hours + configurable CPU/GPU overheat alerts.
 - **1-Click PC Build Card (Camera Button 📷):** generates and copies to clipboard (or saves as `1600×900` PNG) a clean, privacy-safe hardware summary card with zero serial numbers.
-- **9 Adaptive 3D PC & Laptop Renders** matching your detected hardware + custom photo upload.
+- **Live Interactive CAD / Blueprint PC & Laptop Schematic** tinted to your active theme with live CPU/GPU temps, real RAM sticks, and RPM-driven spinning fans + custom photo upload + **340px Compact Mode** side rail.
 
 ### 2. Per-Channel PC Fan & AIO Pump Speed Control
 - Controls motherboard PWM headers (**Nuvoton / ITE / Fintek / ASUS EC / Gigabyte EC** via `PawnIO`), USB AIO liquid coolers & hubs (**Corsair / NZXT Kraken / Aquacomputer / Razer**), and individual GPU fans.
