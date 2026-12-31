@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.2)</a></strong>
+  <strong><a href="https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe">⬇ Download Pin4.exe (v1.6.3)</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://voronik14s-cmyk.github.io/Pin4/">Website</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -51,7 +51,7 @@
 
 ## Quick Start (No Installation Required)
 
-1. Download the standalone portable executable: **[Pin4.exe (v1.6.2)](https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
+1. Download the standalone portable executable: **[Pin4.exe (v1.6.3)](https://github.com/voronik14s-cmyk/Pin4/releases/latest/download/Pin4.exe)** — single self-contained file, no `.NET` install required.
 2. Run `Pin4.exe` on any **Windows 10 / 11 (x64)** desktop PC or laptop.
 3. For full access to motherboard fan headers, AIO pumps, RAM SPD EEPROM chips, and kernel-level ETW FPS tracking, click **`[ RUN AS ADMIN ]`** in the top banner.
 
@@ -59,7 +59,7 @@
 > Zero detections across 67 security vendors — **[View Official VirusTotal Report](https://www.virustotal.com/gui/file/28266155023168e53cd60c13c603e36f617d47e46ec566dfc4046f33229535e1)**.  
 > Because Pin4 is an independent freeware app without a commercial EV code-signing certificate yet, Windows SmartScreen may show an unknown publisher prompt on first launch — click **More info → Run anyway**.
 > ```text
-> SHA-256 (v1.6.2): 7d5400839535af92eb24cc520a1472b00e8ba6251fd5681073a6b53b931b48bc
+> SHA-256 (v1.6.3): 178643e59c8eecd66bb74f06ad9bc63ecd0b8615e0432521394db0c6f31665c9
 > ```
 >
 > <details>
